@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.3](https://github.com/oleksii-donoha/oleksii-donoha/compare/v2.0.2...v2.0.3) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** update @inquirer/prompts to v10 and typescript to v6 ([6b9a865](https://github.com/oleksii-donoha/oleksii-donoha/commit/6b9a865f30c2d93fc4fac5669c270a7bd11fdf70))
+
 ## [2.0.2](https://github.com/oleksii-donoha/oleksii-donoha/compare/v2.0.1...v2.0.2) (2026-12-22)
 
 
