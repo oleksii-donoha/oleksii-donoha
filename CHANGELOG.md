@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.0.2](https://github.com/oleksii-donoha/oleksii-donoha/compare/v2.0.1...v2.0.2) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** update runtime and dev dependencies ([764ba9a](https://github.com/oleksii-donoha/oleksii-donoha/commit/764ba9acae4773bd941070a6418810fa5b569c52))
+* **deps:** update runtime and dev dependencies ([53bc8e5](https://github.com/oleksii-donoha/oleksii-donoha/commit/53bc8e5eb41f9f96d788fe7e2de0c2a1bbfabd27))
+
 ## [2.0.1](https://github.com/oleksii-donoha/oleksii-donoha/compare/v2.0.0...v2.0.1) (2026-09-08)
 
 
